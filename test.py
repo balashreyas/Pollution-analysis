@@ -1,4 +1,3 @@
-
 from databricks.connect import DatabricksSession
 
 # Create a Spark session connected to Databricks serverless compute.
