@@ -1,0 +1,9 @@
+
+bundle:
+  name: pollution_analysis
+
+targets:
+  dev:
+    mode: development
+    workspace:
+      host: 'https://dbc-f2c7d52c-e5e9.cloud.databricks.com/browse?o=7474658521842955'
