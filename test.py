@@ -8,7 +8,6 @@ numbers = spark.range(1, 6)
 
 print("Connected to Databricks!")
 print("Execution results:")
-
 numbers.show()
 
 print("Spark version:", spark.version)
